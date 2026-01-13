@@ -1,0 +1,128 @@
+body {
+    background: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Rounded fonts like Gamtex are ideal */
+    margin: 0;
+    color: #444;
+}
+
+/* Header & Navigation */
+header {
+    background: hotpink; /* Signature Mario Red */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 5px solid #049cd8; /* Mario Blue accent */
+}
+
+.main-nav {
+    background: #fff;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.main-nav h2 {
+    color: rgb(112, 22, 214);
+    margin-bottom: 10px;
+}
+
+.main-nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.main-nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: hotpink;
+}
+
+/* Banner Section */
+.banner {
+    position: relative;
+    max-height: 400px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    display: block;
+}
+
+/* Project Cards */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 3px solid hotpink;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-inner {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-front h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.card-back a {
+    display: inline-block;
+    background: lightskyblue; /* Mario Green */
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-back a:hover {
+    background: hotpink;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: #bbb;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: #049cd8;
+    text-decoration: none;
+}
