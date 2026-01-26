@@ -7,11 +7,11 @@ body {
 
 /* Header & Navigation */
 header {
-    background: hotpink; /* Signature Mario Red */
+    background: linear-gradient(rgb(12, 33, 150), black); 
     color: white;
     padding: 20px 0;
     text-align: center;
-    border-bottom: 5px solid #049cd8; /* Mario Blue accent */
+    border-bottom: 5px solid lightblue; 
 }
 
 .main-nav {
@@ -22,7 +22,7 @@ header {
 }
 
 .main-nav h2 {
-    color: rgb(112, 22, 214);
+    color: skyblue;
     margin-bottom: 10px;
 }
 
@@ -45,7 +45,7 @@ header {
 }
 
 .main-nav a:hover {
-    color: hotpink;
+    color: skyblue;
 }
 
 /* Banner Section */
@@ -75,41 +75,30 @@ main {
 }
 
 .card {
-    background: white;
+    background: lightskyblue;
     width: 280px;
     border-radius: 15px;
     overflow: hidden;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    border: 3px solid hotpink;
+    border: 3px solid slategray;
     transition: transform 0.3s ease;
+    text-align: center;
+    padding: 10px;
 }
 
 .card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-5px);
 }
 
 .card-inner {
-    padding: 20px;
+    padding: 10px;
     text-align: center;
+    background: lightskyblue;
 }
 
 .card-front h2 {
     margin-top: 0;
     color: #333;
-}
-
-.card-back a {
-    display: inline-block;
-    background: lightskyblue; /* Mario Green */
-    color: white;
-    padding: 10px 20px;
-    border-radius: 25px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.card-back a:hover {
-    background: hotpink;
 }
 
 /* Footer */
